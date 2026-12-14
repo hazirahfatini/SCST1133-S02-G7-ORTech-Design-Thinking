@@ -1,66 +1,45 @@
-# Retail360 Consulting Proposal & Plan — SCST1133
+# Case Study from OR Tech using Design Thinking (SCST1133 · S02-G7)
 
-- **Course:** SCST1133 Data Engineering Ecosystem (Section 02, UTM)
-- **Student:** Nur Hazirah Fatini Binti Rashid (A26CS0297)
-- **Group / Mode:** S02-G7 (Individual initial setup; pending full group discussion)
-- **Aligned CLOs:** CLO1, CLO2, CLO3
+> **Course:** SCST1133 — Data Engineering Ecosystem (Section 02, Semester I 2026/2027, Faculty of Computing, UTM)  
+> **Group:** S02-G7  
+> **Repository:** `[Gantikan dengan nama repo yang kau pilih]`
+
+---
 
 ## Overview
-Repository for the **Retail360** consulting proposal and implementation plan, covering requirement framing, milestone sequencing, and scope trade-offs for a data engineering and analytics solution. Currently initialized with individual preparation notes and tracking logs ahead of group discussion.
 
-## Deliverables & Links
-- **Consulting Proposal & Plan:** 
-- **Activity Log:** [`ACTIVITY_LOG.md`](./ACTIVITY_LOG.md)
-- **E-Portfolio:** [https://hazirahfatini.github.io](https://hazirahfatini.github.io)
-
-# Retail360 — End-to-End Analytics & Data Pipeline Consulting Proposal
-
-**Course:** SCST1133 Data Engineering Ecosystem (Section 02, UTM)  
-**Group:** Group 7  
-**Status:** Initial Framework Draft (Individual Preparation — Pending Full Group Alignment)  
-**Individual Progress Log:** [View ACTIVITY_LOG.md](./ACTIVITY_LOG.md)
+This repository documents our group's **Design Thinking Project** based on the **OR Tech** case study for **SCST1133 (Data Engineering Ecosystem)**. Following the updated project brief, the focus is on applying the five-stage Design Thinking process (**Empathize, Define, Ideate, Prototype, and Test**) to frame and prototype a data-driven solution for the **OR Tech** case study, alongside individual reflections, team task logs, video, and presentation deliverables.
 
 ---
 
-## 1. Project Overview & Business Problem
-Retail360 operates across multiple retail touchpoints where sales transactions, inventory records, and customer profiles are stored in fragmented operational systems. This leads to delayed reporting, inconsistent stock visibility, and manual data reconciliation.
+## Key Deliverables & Timeline
 
-This consulting proposal outlines a modular, scalable **end-to-end data engineering architecture** to unify retail data sources, enforce data quality guardrails, and deliver reliable Business Intelligence (BI) reporting for operational and management decisions.
-
----
-
-## 2. Core Objectives
-- **Centralize Multi-Source Retail Data:** Consolidate Point-of-Sale (POS), inventory, and customer datasets into a unified analytical environment.
-- **Automate Cleaning & Transformation:** Replace manual spreadsheet processing with repeatable ETL/ELT pipelines and standardized schemas.
-- **Ensure Data Quality & Reliability:** Implement schema validation, deduplication, and freshness checks before data reaches BI dashboards.
-- **Enable Decision-Oriented Analytics:** Support store-level sales tracking, inventory turnover analysis, and customer purchasing insights.
+| Deliverable | Weight | Requirements & Format | Key Date / Submission Rule |
+| :--- | :---: | :--- | :--- |
+| **Report (`.pdf`)** | **7%** | **1,000–1,500 words** (excluding tables & figures); includes Design Thinking phases & evidence, individual reflections, team/GitHub logs, conclusion, and references. | **Due: 31 December 2026 before 6.00 PM** via UTM E-learning; upload to **GitHub & LinkedIn 1 week after** UTM E-learning submission[cite: 2]. |
+| **Video** | **6%** | **4–5 minutes** multimedia video uploaded to **YouTube** (link included in the report)[cite: 2]. | Submitted / linked with the project report[cite: 2]. |
+| **Presentation** | **7%** | **Pecha Kucha format (2–3 minutes)**; all group members contribute; follow **UTM Smart Day** dress code[cite: 2]. | **5 January 2027** (in class as scheduled)[cite: 2]. |
+| **Peer Assessment** | **5%** | Individual peer evaluation of group collaboration[cite: 2]. | As scheduled by course / lecturer[cite: 2]. |
 
 ---
 
-## 3. Data Sources & Ingestion Scope
-| Source System | Key Entities / Data | Ingestion Pattern |
+## Design Thinking Phases & Planned Outputs
+
+| Phase | Purpose | Expected Evidence & Outputs |
 | :--- | :--- | :--- |
-| **POS / Sales Transactions** | Receipts, line items, store ID, timestamps, payment totals | Daily / scheduled batch ingestion |
-| **Inventory & Product Catalog** | SKU details, categories, stock levels, supplier info | Scheduled batch sync |
-| **Customer & Loyalty** | Customer profiles, membership tiers, purchase history | Incremental batch updates |
+| **1. Empathize** | Understand user needs and OR Tech context[cite: 2]. | User research / data collection summary, sample questions & answers, composite character, observation notes/photos[cite: 2]. |
+| **2. Define** | Synthesize findings and define the core problem[cite: 2]. | Problem statement, persona, user journey map, and defined user needs (action/verb-framed)[cite: 2]. |
+| **3. Ideate** | Brainstorm data-driven solutions[cite: 2]. | Brainstorming process, mind map / idea sketches, list of 3–5 candidate solutions, and selected solution[cite: 2]. |
+| **4. Prototype** | Build a low-fidelity data-driven prototype[cite: 2]. | Mock-up / dashboard mock-up / data flow diagram / simulation (with screenshots) and how it was built[cite: 2]. |
+| **5. Test** | Test prototype with users and refine[cite: 2]. | User testing demo & screenshots, feedback summary, and final recommendations[cite: 2]. |
 
 ---
 
-## 4. Proposed End-to-End Architecture Flow
+## Repository Structure
+
 ```text
-[Operational Sources: POS · Inventory · CRM]
-                    │
-                    ▼
-        [1. Ingestion & Raw Staging]
-                    │
-                    ▼
-   [2. Transformation & Dimensional Modeling]
-      (Cleaning · Deduplication · Star Schema)
-                    │
-                    ▼
-      [3. Data Quality & Governance Checks]
-     (Schema Validation · Null/Anomaly Rules)
-                    │
-                    ▼
-        [4. Analytics & BI Serving Layer]
-     (Sales Dashboards · Inventory Reporting)
+├── README.md
+├── report/
+├── prototype/
+├── evidence/
+└── logs/
