@@ -2,7 +2,7 @@
 
 > **Course:** SCST1133 — Data Engineering Ecosystem (Section 02, Semester I 2026/2027, Faculty of Computing, UTM)  
 > **Group:** S02-G7  
-> **Repository:** `[Gantikan dengan nama repo yang kau pilih]`
+> **Repository:** `SCST1133-S02-G7-ORTech-Design-Thinking
 
 ---
 
